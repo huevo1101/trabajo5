@@ -1,0 +1,63 @@
+body{
+background-color: #B4BFAC;
+}
+.contenedorarriba{
+ background-color: #869C76;
+ padding-inline: 20px;
+}
+.contenedorarriba h1{
+color: ghostwhite;
+font-size: 60px;
+font-family: cursive;
+margin-left: 150px;
+}
+
+
+.contenedormedio img{
+height: 450px;
+}
+.contenedormedio h2{
+text-align: justify;
+color:
+#041205;
+}
+
+.contenedordoble{
+display: flex;
+margin-left: 250px;
+}
+.contenedordoble2{
+margin-left: 100px;
+    display: flex;
+    background-color: ghostwhite;
+    padding: 20px;
+}
+.contenedordoble2 p{
+margin-left: 10px;
+color: darkgrey;
+font-size: 20px;
+   
+}
+.contenedorfinal{
+display: flex;
+margin-left: 80px;
+margin-right: 80px;
+}
+.lugar1{
+background-color: #819987;
+padding: 10px;
+}
+.lugar3{
+background-color: #819987;
+padding: 10px;
+}
+.lugar2{
+background-color:
+#92B39B;
+padding: 10px;
+}
+.lugar4{
+background-color:
+#92B39B;
+padding: 10px;
+}
